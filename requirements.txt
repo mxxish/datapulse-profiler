@@ -1,0 +1,2 @@
+# No runtime dependencies required (Python 3.11+ stdlib only)
+pytest>=8.0
